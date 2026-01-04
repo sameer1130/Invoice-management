@@ -1,0 +1,18 @@
+# Django main
+Django==5.2.*
+django-extensions==4.1
+django-log-request-id==2.1.0
+django-redis==6.0.0
+djangorestframework==3.16.1
+
+# Production Server
+gunicorn==23.0.0
+Pillow==11.3.0
+
+# Database
+psycopg2==2.9.10
+python-decouple==3.8
+
+
+# Misc
+requests==2.32.5
