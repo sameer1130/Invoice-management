@@ -3,7 +3,7 @@ django-debug-toolbar==6.0.0
 django-sslserver==0.22
 ipdb==0.13.13
 jupyterlab==4.4.9
-pre-commit==4.3.0
+pre-commit==4.5.1
 ruff==0.13.3
 SQLAlchemy==2.0.43
 watchdog==6.0.0
