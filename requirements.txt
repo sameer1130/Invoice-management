@@ -1,5 +1,5 @@
 # Django main
-Django==5.2.*
+Django==6.0.*
 django-extensions==4.1
 django-log-request-id==2.1.0
 django-redis==6.0.0
