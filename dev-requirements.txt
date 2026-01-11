@@ -5,5 +5,5 @@ ipdb==0.13.13
 jupyterlab==4.4.9
 pre-commit==4.3.0
 ruff==0.13.3
-SQLAlchemy==2.0.43
+SQLAlchemy==2.0.45
 watchdog==6.0.0
